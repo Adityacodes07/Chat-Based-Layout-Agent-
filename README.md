@@ -1,5 +1,5 @@
 # AI Layout Agent
-LIVE LINK = https://chat-based-layout-agent-two.vercel.app/
+**Demo:** [Open AI Layout Agent](https://chat-based-layout-agent-two.vercel.app/)
 
 AI Layout Agent is a chat-based design editing application that allows users to modify a structured layout JSON using natural language instructions. The application interprets commands such as moving elements, resizing components, and changing the canvas aspect ratio, then returns the updated JSON in real time.
 
@@ -18,8 +18,16 @@ Before running the project, ensure you have the following installed:
 Create a free API key at:
 https://openrouter.ai
 
----
+## Run locally
 
+```bash
+git clone https://github.com/Adityacodes07/Chat-Based-Layout-Agent-.git
+cd Chat-Based-Layout-Agent-
+npm install
+npm run dev
+```
+
+Configure the required OpenRouter API key for local development. Do not commit private API credentials; use a server-side proxy for production secrets.
 
 ---
 
@@ -84,13 +92,11 @@ src/
 ├── App.jsx
 ├── main.jsx
 └── index.css
+```
 
 ---
 
-# APPROACH.md
-
-```md
-# Approach Note
+## Approach Note
 
 ## 1. Prompt Design Strategy
 
